@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title>Hitung Saldo Nasabah</title>
+    </head>
+    <body>
+        <h1>Kalkulator Saldo Akhir Bank X</h1>
+
+        <form action="soal1.proses.php" method="post">
+            <table>
+                <tr>
+                    <td>Saldo Awal (Rp.)</td>
+                    <td>:</td>
+                    <td><input type="text" name="saldo_awal"></td>
+                </tr>
+                <tr>
+                    <td>Bunga Perbulan (%)</td>
+                    <td>:</td>
+                    <td><input type="text" name="bunga" size="5"></td>
+                </tr>
+                <tr>
+                    <td>Lama Bulan</td>
+                    <td>:</td>
+                    <td><input type="text" name="bulan" size="5"></td>
+                </tr>
+            </table>
+            <input type="submit" name="submit" value="Hitung">
+            <input type="reset" name="reset" value="Reset">
+        </form>
+
+    </body>
+</html>
